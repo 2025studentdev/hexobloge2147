@@ -61,10 +61,10 @@ social:
 # Image Settings
 # --------------------------------------
 
-favicon: /img/icon.webp
+favicon: /img/favicon.ico
 
 avatar:
-  img: /img/icon.webp
+  img: /img/favicon.ico
   effect: false
 
 # Disable all banner images
@@ -1193,7 +1193,7 @@ staticTalk:
   enable: true
   title: 说说  # 页面标题，可选
   path: statictalk # 生成路径，如 yoursite.com/statictalk，可选
-  avatar: /img/icon.webp
+  avatar: /img/favicon.ico
   defaultStyle: true # 使用默认样式
   customStyle: # 自定义样式，可选
   markdownRender: true # 是否渲染Markdown
